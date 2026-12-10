@@ -4,7 +4,7 @@
 
 **Name:** Sumit Yadav (also known online as **rockerritesh**)
 **Role:** AI Safety & Mechanistic Interpretability Researcher
-**Currently:** AI Researcher (AI Security & Agentic Systems) at **Astha.ai**
+**Most recently:** AI Researcher (AI Security & Agentic Systems) at **Astha.ai** (May 2025 – Nov 2026)
 **Affiliation:** Computer Engineering graduate, Pulchowk Campus, Tribhuvan University, Nepal
 **Location:** Kathmandu, Nepal
 **Email:** [rockerritesh4@gmail.com](mailto:rockerritesh4@gmail.com) · [076bct088.sumit@pcampus.edu.np](mailto:076bct088.sumit@pcampus.edu.np)
@@ -20,7 +20,7 @@
 
 ## 🧠 **About Me**
 
-Hello! Sumit Yadav is an AI researcher working on the **interpretability and safety of language models**, and on bringing language technology to **Maithili** and other under-served languages. He works on AI security and agentic systems at [Astha.ai](https://astha.ai), writes on his site, and posts short explainers on [YouTube (Audio Obsession)](https://www.youtube.com/@Audio-Obsession).
+Hello! Sumit Yadav is an AI researcher working on the **interpretability and safety of language models**, and on bringing language technology to **Maithili** and other under-served languages. He spent May 2025 to November 2026 on AI security and agentic systems at [Astha.ai](https://astha.ai), writes on his site, and posts short explainers on [YouTube (Audio Obsession)](https://www.youtube.com/@Audio-Obsession).
 
 He has 5+ years of experience building production-grade AI systems. His research studies how safety-aligned LLMs fail silently — through over-refusals, geometric misrepresentation, and surface-level triggers — and how the internal structure of representations can be understood and steered to make models safer and more reliable. That work was accepted at **ACL 2026 (Main Conference, CORE A\*)**. He is also the creator of **maiBERT**, the first BERT for Maithili.
 
@@ -63,11 +63,11 @@ _Bachelor of Computer Engineering (2019 – 2024)_
 
 **Certificates:** [Deep Learning Specialization — DeepLearning.AI](https://www.coursera.org/account/accomplishments/specialization/BREAETYAGNP3) · [GANs Specialization — DeepLearning.AI](https://www.coursera.org/account/accomplishments/specialization/VAG74ZCZZB7Q)
 
-## 🧩 **Professional Experience — Astha.ai (current job)**
+## 🧩 **Professional Experience — Astha.ai (most recent role)**
 
-### **Astha.ai — AI Researcher (AI Security & Agentic Systems)** · Remote, USA · May 2025 – Present
+### **Astha.ai — AI Researcher (AI Security & Agentic Systems)** · Remote, USA · May 2025 – November 2026
 
-This is Sumit's current role. He builds four security scanners for a multi-tenant AI security & compliance SaaS, and owns the platform they run on:
+This was Sumit's most recent role; the engagement ended on 30 November 2026. He built four security scanners for a multi-tenant AI security & compliance SaaS, and owned the platform they ran on:
 
 - **SAFE-MCP scanner (primary author):** the MCP vulnerability scanner that detects attacks on agentic AI systems — tool poisoning, injected tool descriptions and related SAFE-MCP techniques — pairing pattern-based detection with LLM analysis across 78+ MITRE ATT&CK-mapped techniques. He added a statistical analysis mode that makes non-deterministic LLM verdicts reproducible.
 - **LLM-powered code scanner:** hardened the LLM integration layer against prompt injection (canary tokens, untrusted-input escaping, response validation) and built tree-sitter semantic code chunking for stronger context construction, plus observability, caching and quota enforcement. Raised test coverage from 40% to 75% and cleared the strict type-check backlog to zero.
@@ -105,7 +105,7 @@ A year-by-year view of Sumit's path:
 - **2022** — DELTA 3.0 and IT-Meet computer-vision wins.
 - **2023** — Machine learning for Tirhuta Lipi; GritFeat AI Hackathon win.
 - **2024** — AI Engineer at AMNIL; banknote-security paper published.
-- **2025** — Began AI security and agentic-systems research at Astha.ai; SAFE-MCP scanner and the safe-k8s compliance agent.
+- **2025** — Began AI security and agentic-systems research at Astha.ai (May 2025 – Nov 2026); SAFE-MCP scanner and the safe-k8s compliance agent.
 - **2026** — ACL Main Conference paper, NeurIPS Interp4Discovery workshop paper, GLOW @ IJCAI, maiBERT; graduated in Computer Engineering.
 
 ## 🚀 **Major Projects — Language Technology for Maithili**

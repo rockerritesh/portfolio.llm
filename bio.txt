@@ -17,12 +17,12 @@
 **LinkedIn:** [linkedin.com/in/rockerritesh](https://www.linkedin.com/in/rockerritesh/)
 **Hugging Face:** [huggingface.co/rockerritesh](https://huggingface.co/rockerritesh)
 **X (Twitter):** [x.com/rocker_ritesh](https://x.com/rocker_ritesh)
-**YouTube:** [Audio Obsession](https://www.youtube.com/@Audio-Obsession)
+**YouTube:** [Math Obsession](https://www.youtube.com/@Math-Obsession1)
 **Résumé / CV:** [Résumé (4-page)](https://sumityadav.com.np/resume.pdf) · [CV (2-page, academic)](https://sumityadav.com.np/cv.pdf)
 
 ## 🧠 **About Me**
 
-Hello! Sumit Yadav is an AI researcher working on the **interpretability and safety of language models**, and on bringing language technology to **Maithili** and other under-served languages. He is beginning a PhD in Electrical & Computer Engineering at Oklahoma State University, advised by [Prof. Saeed Vahidian](https://saeedvahidian.com/). He spent May 2025 to November 2026 on AI security and agentic systems at [Astha.ai](https://astha.ai), writes on his site, and posts short explainers on [YouTube (Audio Obsession)](https://www.youtube.com/@Audio-Obsession).
+Hello! Sumit Yadav is an AI researcher working on the **interpretability and safety of language models**, and on bringing language technology to **Maithili** and other under-served languages. He is beginning a PhD in Electrical & Computer Engineering at Oklahoma State University, advised by [Prof. Saeed Vahidian](https://saeedvahidian.com/). He spent May 2025 to November 2026 on AI security and agentic systems at [Astha.ai](https://astha.ai), writes on his site, and posts short explainers on [YouTube (Math Obsession)](https://www.youtube.com/@Math-Obsession1).
 
 He has 5+ years of experience building production-grade AI systems. His research studies how safety-aligned LLMs fail silently — through over-refusals, geometric misrepresentation, and surface-level triggers — and how the internal structure of representations can be understood and steered to make models safer and more reliable. That work was accepted at **ACL 2026 (Main Conference, CORE A\*)**. He is also the creator of **maiBERT**, the first BERT for Maithili.
 
@@ -256,7 +256,7 @@ Sumit writes essays and technical explainers on his site, covering:
 - **Culture & Mithila** — Maithili language, Tirhuta script, and Mithila culture
 - **Reflections** — essays and personal reflections
 
-He also runs the **[Audio Obsession](https://www.youtube.com/@Audio-Obsession)** YouTube channel with short AI and mathematics explainers, and has written a technical deep-dive on [Tensor Processing Units (TPUs)](https://sumityadav.com.np/TPUs-2.pdf).
+He also runs the **[Math Obsession](https://www.youtube.com/@Math-Obsession1)** YouTube channel with short AI and mathematics explainers, and has written a technical deep-dive on [Tensor Processing Units (TPUs)](https://sumityadav.com.np/TPUs-2.pdf).
 
 ## 📂 **Documents, Notes & Resources**
 

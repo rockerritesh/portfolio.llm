@@ -5,8 +5,9 @@
 **Name:** Sumit Yadav (also known online as **rockerritesh**)
 **Role:** AI Safety & Mechanistic Interpretability Researcher
 **Most recently:** AI Researcher (AI Security & Agentic Systems) at **Astha.ai** (May 2025 – Nov 2026)
+**Currently:** PhD student, Electrical & Computer Engineering, Oklahoma State University (Spring 2027 intake), advised by [Prof. Saeed Vahidian](https://saeedvahidian.com/)
 **Affiliation:** Computer Engineering graduate, Pulchowk Campus, Tribhuvan University, Nepal
-**Location:** Kathmandu, Nepal
+**Location:** Stillwater, Oklahoma, USA (previously Kathmandu, Nepal)
 **Email:** [rockerritesh4@gmail.com](mailto:rockerritesh4@gmail.com) · [076bct088.sumit@pcampus.edu.np](mailto:076bct088.sumit@pcampus.edu.np)
 **Mobile:** +977-9819856148
 **Portfolio:** [sumityadav.com.np](https://sumityadav.com.np)
@@ -20,7 +21,7 @@
 
 ## 🧠 **About Me**
 
-Hello! Sumit Yadav is an AI researcher working on the **interpretability and safety of language models**, and on bringing language technology to **Maithili** and other under-served languages. He spent May 2025 to November 2026 on AI security and agentic systems at [Astha.ai](https://astha.ai), writes on his site, and posts short explainers on [YouTube (Audio Obsession)](https://www.youtube.com/@Audio-Obsession).
+Hello! Sumit Yadav is an AI researcher working on the **interpretability and safety of language models**, and on bringing language technology to **Maithili** and other under-served languages. He is beginning a PhD in Electrical & Computer Engineering at Oklahoma State University, advised by [Prof. Saeed Vahidian](https://saeedvahidian.com/). He spent May 2025 to November 2026 on AI security and agentic systems at [Astha.ai](https://astha.ai), writes on his site, and posts short explainers on [YouTube (Audio Obsession)](https://www.youtube.com/@Audio-Obsession).
 
 He has 5+ years of experience building production-grade AI systems. His research studies how safety-aligned LLMs fail silently — through over-refusals, geometric misrepresentation, and surface-level triggers — and how the internal structure of representations can be understood and steered to make models safer and more reliable. That work was accepted at **ACL 2026 (Main Conference, CORE A\*)**. He is also the creator of **maiBERT**, the first BERT for Maithili.
 
@@ -53,6 +54,11 @@ Sumit's technical toolkit:
 **Soft Skills:** Leadership, writing, public speaking, event management
 
 ## 🎓 **Education**
+
+**Oklahoma State University — Stillwater, Oklahoma, USA**
+_PhD, Electrical & Computer Engineering (2027 – present)_
+
+Advised by [Prof. Saeed Vahidian](https://saeedvahidian.com/), School of Electrical and Computer Engineering. Research on multimodal learning, LLMs, agentic and trustworthy AI — continuing his work on interpretability and AI safety.
 
 **Pulchowk Engineering College, Institute of Engineering (IOE), Tribhuvan University — Kathmandu, Nepal**
 _Bachelor of Computer Engineering (2019 – 2024)_
@@ -106,7 +112,8 @@ A year-by-year view of Sumit's path:
 - **2023** — Machine learning for Tirhuta Lipi; GritFeat AI Hackathon win.
 - **2024** — AI Engineer at AMNIL; banknote-security paper published.
 - **2025** — Began AI security and agentic-systems research at Astha.ai (May 2025 – Nov 2026); SAFE-MCP scanner and the safe-k8s compliance agent.
-- **2026** — ACL Main Conference paper, NeurIPS Interp4Discovery workshop paper, GLOW @ IJCAI, maiBERT; graduated in Computer Engineering.
+- **2026** — ACL Main Conference paper, NeurIPS Interp4Discovery workshop paper, GLOW @ IJCAI, maiBERT; graduated in Computer Engineering; concluded the Astha.ai engagement.
+- **2027** — Began a PhD in Electrical & Computer Engineering at Oklahoma State University, advised by Prof. Saeed Vahidian.
 
 ## 🚀 **Major Projects — Language Technology for Maithili**
 
